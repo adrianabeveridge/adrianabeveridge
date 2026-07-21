@@ -1,6 +1,6 @@
 # Hi! I'm Adriana 👋
 📊 Data Analytics Student | Python · SQL · Tableau  
-🎓 TripleTen Bootcamp — Course completed, certificate pending  
+🎓 TripleTen Bootcamp — Course completed. 
 📍 Pittsburgh, PA | Open to remote opportunities  
 🔗 [LinkedIn](https://www.linkedin.com/in/adriana-beveridge-0ba523398/)
 
